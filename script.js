@@ -2531,7 +2531,7 @@ return `<div class="pr-brand">
 <div class="pr-mark"><img src="logo.png" class="pr-logo" alt="Logo" onerror="this.remove()"><i class="fa-solid fa-chart-line"></i></div>
 <div class="pr-brandtxt">
 <h1>AR Calculation Tool</h1>
-<div class="pr-ded">Made by DRE</div>
+<div class="pr-ded"></div>
 </div>
 <div class="pr-meta">Printed On<br><strong>${fmtDate(now)} ${timeStr}</strong></div>
 </div>`;
